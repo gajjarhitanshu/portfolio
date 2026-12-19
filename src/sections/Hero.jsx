@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import Hero3D from '../components/Hero3D'
+import HeroField from '../components/HeroField'
 import { META, ROLES } from '../data'
 import useIsMobile from '../hooks/useIsMobile'
 
@@ -30,8 +30,8 @@ export default function Hero() {
       overflow: 'hidden',
       background: 'var(--ink)',
     }}>
-      {/* 3D Canvas */}
-      <Hero3D />
+      {/* Flow-field canvas */}
+      <HeroField />
 
       {/* Star particles overlay */}
       <style>{`
